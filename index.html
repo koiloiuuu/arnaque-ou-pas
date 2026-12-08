@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Repérez les signaux suspects d’un SMS ou e-mail. Analyse privée dans votre navigateur, sans envoyer votre message.">
+  <title>Arnaque ou Pas ? — Prenez le temps de vérifier</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Arnaque ou Pas, accueil"><span class="brand-icon" aria-hidden="true">!</span><span>arnaque<span class="brand-light">ou</span>pas</span></a>
+    <a class="top-link" href="#bons-reflexes">Les bons réflexes <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> LE DOUTE EST UN BON RÉFLEXE</p>
+        <h1>Un message bizarre&nbsp;?<br><span>Prenez le temps.</span></h1>
+        <p class="hero-text">Collez un SMS ou un e-mail. On repère ensemble quelques signes qui méritent votre attention.</p>
+        <div class="privacy-note"><span aria-hidden="true">◉</span><span><strong>Privé par défaut.</strong> L’analyse se fait dans votre navigateur. Votre texte n’est ni envoyé ni enregistré.</span></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>STOP</span><span>·</span><span>VÉRIFIE</span><span>·</span><span>AGIS</span></div>
+    </section>
+
+    <section class="analyzer-card" aria-labelledby="analyzer-title">
+      <div class="card-heading">
+        <div><p class="eyebrow">VÉRIFICATION LOCALE</p><h2 id="analyzer-title">Que dit le message&nbsp;?</h2></div>
+        <span class="step-badge">01 <span>/ 02</span></span>
+      </div>
+      <p class="instruction">Collez le texte reçu ci-dessous. Retirez les informations privées avant de le coller.</p>
+      <label class="sr-only" for="message-input">Texte du SMS ou de l’e-mail à analyser</label>
+      <textarea id="message-input" maxlength="5000" placeholder="Ex. : Votre colis est bloqué. Réglez 1,99 € pour le recevoir…" spellcheck="false"></textarea>
+      <div class="input-footer"><span id="privacy-caption">Rien ne quitte cette page.</span><span id="character-count">0 / 5 000</span></div>
+      <div class="button-row">
+        <button id="analyze-button" class="primary-button" type="button"><span>Analyser le message</span><span aria-hidden="true">↗</span></button>
+        <button id="clear-button" class="secondary-button" type="button">Effacer</button>
+      </div>
+      <p class="example-label">Ou essayez un exemple :</p>
+      <div class="examples">
+        <button class="example-chip" type="button" data-example="parcel">📦 Faux colis</button>
+        <button class="example-chip" type="button" data-example="account">🔒 Faux compte</button>
+        <button class="example-chip" type="button" data-example="ordinary">✉️ Message ordinaire</button>
+      </div>
+    </section>
+
+    <section id="result" class="result-card" hidden aria-live="polite" aria-atomic="true" aria-labelledby="result-title">
+      <div class="result-top"><div><p class="eyebrow">CE QUE L’OUTIL A REPÉRÉ</p><h2 id="result-title"></h2></div><span id="result-mark" class="result-mark" aria-hidden="true"></span></div>
+      <p id="result-summary" class="result-summary"></p>
+      <ul id="signals-list" class="signals-list"></ul>
+      <div class="next-action"><span class="action-number">1</span><div><strong>Ne cliquez pas pour vérifier.</strong><p>Ouvrez vous-même le site ou l’application officielle, ou contactez l’organisme avec un numéro que vous connaissez déjà.</p></div></div>
+      <p class="result-disclaimer">Cette analyse automatique repère des formulations et liens courants. Elle peut se tromper : l’absence de signal ne prouve pas qu’un message est légitime.</p>
+    </section>
+
+    <section id="bons-reflexes" class="tips-section">
+      <div class="tips-intro"><p class="eyebrow">EN CAS DE DOUTE</p><h2>Trois réflexes<br>qui vous protègent.</h2><p>Les fraudeurs savent imiter les messages officiels. Prenez une pause avant d’agir.</p></div>
+      <div class="tip-list">
+        <article class="tip"><span class="tip-no">01</span><div><h3>Ne cliquez pas</h3><p>N’ouvrez pas le lien ni la pièce jointe inattendue. Une adresse qui commence par HTTPS n’est pas une preuve que le site est légitime.</p></div><span class="tip-icon" aria-hidden="true">↗</span></article>
+        <article class="tip"><span class="tip-no">02</span><div><h3>Vérifiez ailleurs</h3><p>Retrouvez le numéro ou l’adresse du service sur son site officiel, puis contactez-le directement. Ne répondez pas au message suspect.</p></div><span class="tip-icon" aria-hidden="true">⌕</span></article>
+        <article class="tip"><span class="tip-no">03</span><div><h3>Si vous avez déjà cliqué</h3><p>Si vous avez communiqué vos coordonnées bancaires, contactez votre banque sans attendre. Gardez le message et demandez conseil via 17Cyber.</p></div><span class="tip-icon" aria-hidden="true">↗</span></article>
+      </div>
+    </section>
+
+    <section class="official-box" aria-labelledby="official-title">
+      <div class="official-mark" aria-hidden="true">✓</div><div><p class="eyebrow">BESOIN D’AIDE OU DE SIGNALER ?</p><h2 id="official-title">Passez par les services officiels.</h2><p>Notre outil donne des pistes, pas un diagnostic officiel. Ces services peuvent vous guider selon votre situation.</p><div class="official-links"><a href="https://17cyber.gouv.fr/" target="_blank" rel="noopener noreferrer">17Cyber <span aria-hidden="true">↗</span></a><a href="https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing" target="_blank" rel="noopener noreferrer">Conseils anti-hameçonnage <span aria-hidden="true">↗</span></a><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34800" target="_blank" rel="noopener noreferrer">Signaler selon Service-Public <span aria-hidden="true">↗</span></a><a href="https://www.33700.fr/" target="_blank" rel="noopener noreferrer">33700 <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+
+    <footer><a class="brand footer-brand" href="#accueil"><span class="brand-icon" aria-hidden="true">!</span><span>arnaque<span class="brand-light">ou</span>pas</span></a><p>Un outil de sensibilisation, sans envoi ni conservation des messages.</p><p class="credit">Projet vibe codé avec l’aide de ChatGPT.</p><a class="back-top" href="#accueil">Retour en haut ↑</a></footer>
+  </main>
+</body>
+</html>
